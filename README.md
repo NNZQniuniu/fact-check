@@ -114,4 +114,4 @@ These are the deliberate trade-offs, since they look like omissions otherwise:
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (SPDX: `LicenseRef-MITNC-1.0`). It is a **source-available** license, not OSI open source: permissive MIT-style terms for everyone except Anthropic, PBC and its affiliates. See [LICENSE](LICENSE) for the full terms.

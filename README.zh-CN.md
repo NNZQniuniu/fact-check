@@ -114,4 +114,4 @@ DSH 只扫一层(`<root>/<name>/SKILL.md`)。三个技能在同一个仓库里,�
 
 ## 许可
 
-MIT —— 见 [LICENSE](LICENSE)。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）授权：对除 Anthropic, PBC 及其关联方以外的所有人，按 MIT 式的宽松条款提供。它是 **source-available（源码可用）** 协议，**不是 OSI 认可的开源协议**。全文见 [LICENSE](LICENSE)。
